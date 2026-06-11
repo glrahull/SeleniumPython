@@ -5,7 +5,7 @@ from Base import InitiateDriver
 from Pages import RegistrationPage
 import pytest
 import openpyxl
-from  DataGenerate import  DataGen
+from DataGenerate import DataGen
 
 
 @pytest.mark.parametrize('data',DataGen.dataGenerator())
